@@ -10,6 +10,9 @@ Provide your API key in the `Authorization` header in all requests:
 Authorization: Bearer <API KEY>
 ```
 
+> [!IMPORTANT]
+> You must purchase API credits to create generations using our API. Head over to [fill3d.ai/fill](https://www.fill3d.ai/fill) and click on your user button to view your current balance.
+
 ## Create a Scene
 Before generating images, you must first create a scene which contains relevant metadata about your image:
 ```
