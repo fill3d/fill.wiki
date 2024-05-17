@@ -13,7 +13,7 @@ Authorization: Bearer <API KEY>
 ## Create a Scene
 Before generating images, you must first create a scene which contains relevant metadata about your image:
 ```
-/POST https://www.fill3d.ai/api/scenes
+POST https://www.fill3d.ai/api/scenes
 
 {
   "image": "<image URL>"
