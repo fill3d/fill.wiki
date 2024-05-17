@@ -15,21 +15,19 @@ Authorization: Bearer <API KEY>
 
 ## Create a Scene
 Before generating images, you must first create a scene which contains relevant metadata about your image:
-<div style="display: flex; justify-content: space-between;">
-<div style="flex: 1; padding-right: 10px;">
+| | |
+|---|---|
 ```json5
 // POST https://www.fill3d.ai/api/scenes
 {
   "image": "<image URL>"
 }
 ```
-</div>
-<div style="flex: 1; padding-left: 10px;">
+|
 ```json5
 // Response
 ```
-</div>
-</div>
+|
 
 > [!TIP]
 > Creating a scene can usually take about 20-30 seconds. Make sure to set your request timeout configuration appropriately.
