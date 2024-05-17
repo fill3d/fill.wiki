@@ -3,7 +3,7 @@ Fill 3D provides a public API for making generations in your own custom applicat
 ## Authenticating Requests
 All requests must be authenticated with an active Fill 3D API key. Generate your API key at [fill3d.ai/fill](https://fill3d.ai/fill):
 
-*INCOMPLETE*
+[GIF here]
 
 Provide your API key in the `Authorization` header in all requests:
 ```
